@@ -32,7 +32,7 @@ A premium, owner-scoped **client analytics dashboard** for small agencies, freel
 
 ## 🏠 Overview
 
-**Meridian** is the third project in the [Freelance Portfolio](..) — a focused, opinionated admin portal that gives a single business owner a clean, fast, and secure place to:
+**Meridian** is a focused, opinionated admin portal that gives a single business owner a clean, fast, and secure place to:
 
 - See **Monthly Recurring Revenue (MRR)**, **Lifetime Value (LTV)**, and **Growth Index** at a glance.
 - Browse, search, sort, and paginate a **client roster** with status filters.
