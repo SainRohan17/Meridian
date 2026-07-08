@@ -408,7 +408,7 @@ When you change [`supabase/migrations/0001_init.sql`](project-3-client-dashboard
 
 ## 📄 License
 
-This project is provided as a **portfolio / starter template**. The fictional brand "Meridian", the demo profile (`Alex Carter`), the bundled fake client names (Acme, Stark Industries, Wayne Enterprises, etc.), and all phone numbers / emails are placeholders. Reuse the architecture freely.
+This project is provided as a **starter template**. The fictional brand "Meridian", the demo profile (`Alex Carter`), the bundled fake client names (Acme, Stark Industries, Wayne Enterprises, etc.), and all phone numbers / emails are placeholders. Reuse the architecture freely.
 
 ---
 
